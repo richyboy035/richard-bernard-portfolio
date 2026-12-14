@@ -212,9 +212,10 @@ export const projects: Project[] = [
     overview: 'NovaWallet is a testnet-first wallet interface prototype built to demonstrate a clear Web3 account experience without taking custody of users’ keys.',
     challenge: 'Wallet interfaces can feel difficult to understand for newcomers. Account state, network selection, token balances and transaction approval need to be presented clearly before a user interacts with the blockchain.',
     approach: 'Designed a responsive wallet dashboard and connected it to an existing browser wallet using wagmi and viem. Used Ethereum Sepolia for development and a public explorer API for token and transaction activity.',
-    solution: 'A React and TypeScript wallet prototype with injected wallet connection, Sepolia native balance and ERC-20 holdings, recent on-chain activity, transaction details, refresh controls, send review and receive-address QR presentation.',
+    solution: 'A React and TypeScript wallet prototype with a branded splash screen, sign-in/create-account onboarding states, injected wallet connection, Sepolia native balance and ERC-20 holdings, recent on-chain activity, transaction details, refresh controls, send review and receive-address QR presentation.',
     highlights: [
-      'Connects to an existing injected browser wallet such as MetaMask',
+      'Branded animated splash screen and responsive sign-in/create-account onboarding',
+      'Wallet-first access flow connects an existing injected browser wallet such as MetaMask',
       'Displays connected account and Ethereum Sepolia network state',
       'Reads native ETH balance and ERC-20 token holdings',
       'Loads incoming and outgoing on-chain activity with explorer links',
@@ -223,7 +224,7 @@ export const projects: Project[] = [
       'Keeps signing and key custody inside the connected wallet provider',
     ],
     keyDecision: 'Keep the prototype non-custodial: NovaWallet never asks for or stores seed phrases or private keys, and transactions require explicit approval from the connected wallet. Sepolia testnet is the supported network for this build.',
-    outcome: 'Demonstrated wallet connection, live Sepolia account data, token and transaction history, and a testnet send/receive experience using MetaMask. This is a portfolio and learning prototype, not a production wallet or financial service; mainnet support, fiat services, swaps and smart-contract features are not represented as complete.',
+    outcome: 'Demonstrates a branded onboarding experience, wallet connection, live Sepolia account data, token and transaction history, and a testnet send/receive experience. The sign-in and create-account screens are wallet-connection entry points, not email/password identity accounts; NovaWallet does not generate or store wallets. This is a portfolio and learning prototype, not a production wallet or financial service.',
     technologies: ['React', 'TypeScript', 'Vite', 'wagmi', 'viem', 'Ethereum Sepolia', 'MetaMask', 'Blockscout API'],
   },
 
