@@ -39,8 +39,10 @@ In Supabase → SQL Editor, run these files in order:
 1. `supabase/migrations/202611250001_initial_schema.sql`
 2. `supabase/migrations/20261126115351_tighten_project_policies_and_revoke_auto_enable_rpc.sql`
 3. `supabase/seed.sql`
+4. `supabase/migrations/202612140001_add_project_repository_url.sql`
+5. `supabase/seed-portfolio-projects.sql`
 
-The migration creates the project table, private contact-message table, admin membership table, RLS policies, and public `project-media` storage bucket. The seed adds the five current product concepts as published records.
+The initial migration creates the project table, private contact-message table, admin membership table, RLS policies, and public `project-media` storage bucket. The seed adds the original product concepts. The later migration adds a dedicated source-repository URL field, and the additional portfolio seed publishes the Richard Luxury Hotel and NovaWallet development case studies.
 
 ### 3. Create the administrator
 
