@@ -27,6 +27,11 @@ function toProject(row: ProjectRow): Project {
     outcome: row.outcome,
     technologies: row.technologies ?? [],
     coverImage: row.cover_image ?? undefined,
+    galleryImages: row.slug === 'richard-luxury-hotel'
+      ? ['/images/case-studies/richard-hotel-home.jpg', '/images/case-studies/richard-hotel-rooms.jpg']
+      : row.slug === 'novawallet'
+        ? ['/images/case-studies/novawallet-splash.jpg', '/images/case-studies/novawallet-signin.jpg', '/images/case-studies/novawallet-signup.jpg']
+        : undefined,
   };
 }
 

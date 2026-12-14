@@ -2,6 +2,7 @@ export type Project = {
   name: string;
   slug?: string;
   coverImage?: string;
+  galleryImages?: string[];
   type: string;
   desc: string;
   tags: string[];
@@ -178,6 +179,8 @@ export const projects: Project[] = [
     desc: 'A hotel website and reservation-management starter with room discovery, private spaces, guest experiences and an admin booking dashboard.',
     tags: ['Full-stack Development', 'PHP', 'MySQL', 'Booking UX'],
     visual: 'hotel',
+    coverImage: '/images/case-studies/richard-hotel-home.jpg',
+    galleryImages: ['/images/case-studies/richard-hotel-home.jpg', '/images/case-studies/richard-hotel-rooms.jpg'],
     repositoryUrl: 'https://github.com/richyboy035/richard-luxury-hotel/tree/development',
     category: 'Development',
     role: 'Product Designer & Full-stack Developer',
@@ -205,6 +208,8 @@ export const projects: Project[] = [
     desc: 'A non-custodial Ethereum wallet interface prototype for connecting an existing wallet and exploring Sepolia assets and transactions.',
     tags: ['Web3', 'React', 'TypeScript', 'Ethereum'],
     visual: 'nova',
+    coverImage: '/images/case-studies/novawallet-splash.jpg',
+    galleryImages: ['/images/case-studies/novawallet-splash.jpg', '/images/case-studies/novawallet-signin.jpg', '/images/case-studies/novawallet-signup.jpg'],
     repositoryUrl: 'https://github.com/richyboy035/nova-wallet',
     category: 'Development',
     role: 'Product Designer & Front-end Developer',

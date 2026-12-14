@@ -594,6 +594,28 @@ export default function Projects({
                 </div>
               </div>
 
+              {selectedProject.galleryImages && selectedProject.galleryImages.length > 0 && (
+                <section className="px-5 pt-8 sm:px-8 md:px-12">
+                  <div className="mb-4 flex items-end justify-between gap-4">
+                    <div>
+                      <p className="text-[10px] uppercase tracking-[.2em] text-lime/70">Project screens</p>
+                      <h3 className="mt-2 text-2xl font-semibold text-white">Inside the experience</h3>
+                    </div>
+                    <span className="text-xs text-white/35">{selectedProject.galleryImages.length} screens</span>
+                  </div>
+                  <div className="grid gap-4 sm:grid-cols-2">
+                    {selectedProject.galleryImages.map((image, imageIndex) => (
+                      <figure key={image} className="overflow-hidden rounded-xl border border-white/10 bg-white/[.025]">
+                        <img src={image} alt={`${selectedProject.name} screen ${imageIndex + 1}`} className="block h-auto w-full" loading="lazy" />
+                        <figcaption className="border-t border-white/[.07] px-3 py-2 text-xs text-white/45">
+                          {image.split('/').pop()?.replace(/\.jpg$/, '').replace(/-/g, ' ')}
+                        </figcaption>
+                      </figure>
+                    ))}
+                  </div>
+                </section>
+              )}
+
               <div className="px-5 pb-8 pt-7 sm:px-8 md:px-12 md:pb-12 md:pt-10">
                 <div className="grid gap-7 border-b border-white/10 pb-8 sm:grid-cols-2 lg:grid-cols-4">
                   <div>
