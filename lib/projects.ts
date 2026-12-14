@@ -12,6 +12,7 @@ function toProject(row: ProjectRow): Project {
     visual: row.visual,
     featured: row.featured,
     liveUrl: row.live_url ?? undefined,
+    repositoryUrl: row.repository_url ?? undefined,
     prototypeUrl: row.prototype_url ?? undefined,
     behanceUrl: row.behance_url ?? undefined,
     category: row.category,
