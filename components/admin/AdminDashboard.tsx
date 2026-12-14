@@ -7,7 +7,7 @@ import type { ContactMessageRow, ProjectRow, ProjectStatus } from '@/lib/supabas
 
 type Draft = {
   name: string; slug: string; type: string; desc: string; tags: string;
-  visual: string; featured: boolean; live_url: string; prototype_url: string;
+  visual: string; featured: boolean; live_url: string; prototype_url: string; repository_url: string;
   behance_url: string; category: string; role: string; year: string;
   overview: string; challenge: string; approach: string; solution: string;
   highlights: string; key_decision: string; outcome: string;
@@ -16,7 +16,7 @@ type Draft = {
 
 const emptyDraft: Draft = {
   name: '', slug: '', type: 'Product concept', desc: '', tags: 'Product Design',
-  visual: 'pocket', featured: false, live_url: '', prototype_url: '', behance_url: '',
+  visual: 'pocket', featured: false, live_url: '', prototype_url: '', repository_url: '', behance_url: '',
   category: 'Product Design', role: 'Product Designer', year: String(new Date().getFullYear()),
   overview: '', challenge: '', approach: '', solution: '', highlights: '',
   key_decision: '', outcome: '', technologies: 'Figma, Product Design',
@@ -30,7 +30,7 @@ function toDraft(project: ProjectRow): Draft {
   return {
     name: project.name, slug: project.slug, type: project.type, desc: project.description,
     tags: (project.tags ?? []).join(', '), visual: project.visual, featured: project.featured,
-    live_url: project.live_url ?? '', prototype_url: project.prototype_url ?? '',
+    live_url: project.live_url ?? '', prototype_url: project.prototype_url ?? '', repository_url: project.repository_url ?? '',
     behance_url: project.behance_url ?? '', category: project.category, role: project.role,
     year: project.year, overview: project.overview, challenge: project.challenge,
     approach: project.approach, solution: project.solution,
@@ -92,6 +92,7 @@ export default function AdminDashboard({
         featured: draft.featured,
         live_url: draft.live_url.trim() || null,
         prototype_url: draft.prototype_url.trim() || null,
+        repository_url: draft.repository_url.trim() || null,
         behance_url: draft.behance_url.trim() || null,
         category: draft.category.trim(),
         role: draft.role.trim(),
@@ -238,7 +239,7 @@ export default function AdminDashboard({
                 <div className="grid gap-4 sm:grid-cols-3">
                   <label className={labelClass}>Role<input value={draft.role} onChange={(e) => setField('role', e.target.value)} className={inputClass} /></label>
                   <label className={labelClass}>Year<input value={draft.year} onChange={(e) => setField('year', e.target.value)} className={inputClass} /></label>
-                  <label className={labelClass}>Visual key<select value={draft.visual} onChange={(e) => setField('visual', e.target.value)} className={inputClass}>{['rent','pocket','border','ajo','power','seller','club','portfolio'].map((item) => <option key={item}>{item}</option>)}</select></label>
+                  <label className={labelClass}>Visual key<select value={draft.visual} onChange={(e) => setField('visual', e.target.value)} className={inputClass}>{['rent','pocket','border','ajo','power','seller','club','portfolio','hotel','nova'].map((item) => <option key={item}>{item}</option>)}</select></label>
                 </div>
                 <label className={labelClass}>Tags (comma separated)<input value={draft.tags} onChange={(e) => setField('tags', e.target.value)} className={inputClass} /></label>
                 <label className={labelClass}>Technologies (comma separated)<input value={draft.technologies} onChange={(e) => setField('technologies', e.target.value)} className={inputClass} /></label>
@@ -248,6 +249,7 @@ export default function AdminDashboard({
                 <div className="grid gap-4 sm:grid-cols-3">
                   <label className={labelClass}>Live URL<input value={draft.live_url} onChange={(e) => setField('live_url', e.target.value)} className={inputClass} /></label>
                   <label className={labelClass}>Prototype URL<input value={draft.prototype_url} onChange={(e) => setField('prototype_url', e.target.value)} className={inputClass} /></label>
+                  <label className={labelClass}>Repository URL<input value={draft.repository_url} onChange={(e) => setField('repository_url', e.target.value)} className={inputClass} /></label>
                   <label className={labelClass}>Behance URL<input value={draft.behance_url} onChange={(e) => setField('behance_url', e.target.value)} className={inputClass} /></label>
                 </div>
                 {([
