@@ -180,7 +180,7 @@ export const projects: Project[] = [
     tags: ['Full-stack Development', 'PHP', 'MySQL', 'Booking UX'],
     visual: 'hotel',
     coverImage: '/images/case-studies/richard-hotel-home.jpg',
-    galleryImages: ['/images/case-studies/richard-hotel-home.jpg', '/images/case-studies/richard-hotel-rooms.jpg'],
+    galleryImages: ['/images/case-studies/richard-hotel-home.jpg', '/images/case-studies/richard-hotel-rooms.jpg', '/images/case-studies/richard-hotel-spaces.jpg', '/images/case-studies/richard-hotel-experiences.jpg', '/images/case-studies/richard-hotel-booking.jpg', '/images/case-studies/richard-hotel-gallery.jpg'],
     repositoryUrl: 'https://github.com/richyboy035/richard-luxury-hotel/tree/development',
     category: 'Development',
     role: 'Product Designer & Full-stack Developer',
