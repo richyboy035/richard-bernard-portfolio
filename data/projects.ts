@@ -8,6 +8,7 @@ export type Project = {
   visual: string;
   featured?: boolean;
   liveUrl?: string;
+  repositoryUrl?: string;
   prototypeUrl?: string;
   behanceUrl?: string;
   category: string;
