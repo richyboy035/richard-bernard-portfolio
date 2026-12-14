@@ -103,6 +103,18 @@ function ProjectVisual({
       accent: '#c5ff36',
       palette: 'from-[#19332e] via-[#111f1d] to-[#090a09]',
     },
+    hotel: {
+      title: 'Richard Luxury Hotel',
+      subtitle: 'HOSPITALITY · BOOKINGS · PHP / MYSQL',
+      accent: '#d9b779',
+      palette: 'from-[#342719] via-[#1d1915] to-[#090a09]',
+    },
+    nova: {
+      title: 'NovaWallet',
+      subtitle: 'WEB3 · ETHEREUM SEPOLIA · REACT',
+      accent: '#a78bfa',
+      palette: 'from-[#252047] via-[#17152b] to-[#090a09]',
+    },
   };
 
   const item = visuals[kind] ?? visuals.pocket;
@@ -431,6 +443,17 @@ export default function Projects({
                     >
                       View case study <ArrowUpRight size={15} />
                     </button>
+
+                    {project.repositoryUrl && (
+                      <a
+                        href={project.repositoryUrl}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="inline-flex items-center gap-2 rounded-full border border-white/15 px-3 py-2 text-xs text-white/70 transition hover:border-lime/50 hover:text-lime"
+                      >
+                        View source code <ArrowUpRight size={14} />
+                      </a>
+                    )}
 
                     {project.liveUrl && (
                       <a
