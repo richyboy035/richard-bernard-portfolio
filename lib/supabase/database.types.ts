@@ -77,6 +77,7 @@ export type Database = {
           outcome: string
           overview: string
           prototype_url: string | null
+          repository_url: string | null
           role: string
           slug: string
           solution: string
@@ -106,6 +107,7 @@ export type Database = {
           outcome?: string
           overview?: string
           prototype_url?: string | null
+          repository_url?: string | null
           role?: string
           slug: string
           solution?: string
